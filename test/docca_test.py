@@ -2036,7 +2036,8 @@ def test_overload_set():
                                 { 'tag': 'type', 'items': ['int'] },
                                 {
                                     'tag': 'briefdescription',
-                                    'items': ['brief1'],
+                                    # Doxygen adds whitespace to copied briefs.
+                                    'items': ['brief1   '],
                                 },
                             ],
                         },
