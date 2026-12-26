@@ -1086,7 +1086,7 @@ class OverloadSet():
         briefs_backwards = []
         for func in self.funcs:
             brief = (
-                ''.join(func._brief.itertext())
+                ''.join(func._brief.itertext()).strip()
                 if func._brief is not None
                 else ''
             )
